@@ -82,12 +82,6 @@ Para modificar o projeto:
 - **Estilos**: Modifique `sytle.css` (considere renomear para `style.css`)
 - **Imagens**: Substitua os arquivos em `assets/`
 
-## ⚠️ Notas
-
-- ⚠️ Há um pequeno typo no nome do arquivo CSS: `sytle.css` (deveria ser `style.css`)
-- O projeto usa a tag `<hr>` com classe `border` para separadores
-- Responsive design otimizado para diferentes tamanhos de tela
-
 ## 📝 Autor
 
 Feito com ❤️ pela Rocketseat
